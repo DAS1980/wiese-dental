@@ -153,7 +153,7 @@ const DentistSachseTxPage = React.forwardRef<HTMLDivElement>((props, ref) => {
                   asChild
                   className="bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white px-8 py-3"
                 >
-                  <a href="/request-an-appointment">Request an Appointment</a>
+                  <a href="/request-an-appointment/">Request an Appointment</a>
                 </Button>
               </div>
 
@@ -401,7 +401,7 @@ const DentistSachseTxPage = React.forwardRef<HTMLDivElement>((props, ref) => {
               asChild
               className="bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white px-10 py-3 text-base"
             >
-              <a href="/request-an-appointment">Book Your Visit Today</a>
+              <a href="/request-an-appointment/">Book Your Visit Today</a>
             </Button>
           </div>
         </section>

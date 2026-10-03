@@ -9,11 +9,11 @@ const Header = () => {
 
   const navItems = [
     { label: "Home", href: "/" },
-    { label: "About Us", href: "/about-us" },
-    { label: "Our Services", href: "/our-services" },
-    { label: "For Patients", href: "/for-patients" },
-    { label: "Smile Gallery", href: "/smile-gallery" },
-    { label: "Service Area", href: "/service-locations" },
+    { label: "About Us", href: "/about-us/" },
+    { label: "Our Services", href: "/our-services/" },
+    { label: "For Patients", href: "/for-patients/" },
+    { label: "Smile Gallery", href: "/smile-gallery/" },
+    { label: "Service Area", href: "/service-locations/" },
   ];
 
   return (
@@ -120,7 +120,7 @@ const Header = () => {
                       asChild
                       className="w-full bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white"
                     >
-                      <a href="/request-an-appointment" onClick={() => setIsOpen(false)}>
+                      <a href="/request-an-appointment/" onClick={() => setIsOpen(false)}>
                         Appointment Request
                       </a>
                     </Button>

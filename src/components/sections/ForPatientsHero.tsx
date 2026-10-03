@@ -47,7 +47,7 @@ const ForPatientsHero = () => {
               className="bg-white hover:bg-white/90 px-8 py-6 text-base font-semibold shadow-lg"
               style={{ color: "hsl(184 82% 40%)" }}
             >
-              <a href="/request-an-appointment">
+              <a href="/request-an-appointment/">
                 <CalendarDays className="mr-2 h-5 w-5" />
                 Request an Appointment
               </a>

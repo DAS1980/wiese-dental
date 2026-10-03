@@ -120,7 +120,7 @@ const SmileGallery = React.forwardRef<HTMLDivElement>((props, ref) => {
               size="lg"
               className="bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white px-10 py-4 text-base font-semibold rounded-full shadow-md hover:shadow-lg transition-all duration-200"
             >
-              <a href="/request-an-appointment">Schedule Your Appointment</a>
+              <a href="/request-an-appointment/">Schedule Your Appointment</a>
             </Button>
           </div>
         </section>

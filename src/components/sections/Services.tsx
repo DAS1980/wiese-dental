@@ -111,7 +111,7 @@ const Services = () => {
             }}
             asChild
           >
-            <Link to="/our-services">Explore All Our Dental Services</Link>
+            <Link to="/our-services/">Explore All Our Dental Services</Link>
           </Button>
         </div>
       </div>

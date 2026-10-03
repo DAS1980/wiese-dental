@@ -308,7 +308,7 @@ const OurServicesContent = () => {
                         color: "white",
                       }}
                     >
-                      <a href="/request-an-appointment">Schedule a Visit</a>
+                      <a href="/request-an-appointment/">Schedule a Visit</a>
                     </Button>
                   </AccordionContent>
                 </AccordionItem>
@@ -338,7 +338,7 @@ const OurServicesContent = () => {
               className="bg-white hover:bg-white/90 px-8 font-semibold shadow-md"
               style={{ color: "hsl(184 82% 40%)" }}
             >
-              <a href="/request-an-appointment">Request an Appointment</a>
+              <a href="/request-an-appointment/">Request an Appointment</a>
             </Button>
             <Button
               asChild

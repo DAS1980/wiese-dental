@@ -6,16 +6,16 @@ import Footer from "@/components/sections/Footer";
 import { MapPin } from "lucide-react";
 
 const serviceAreas = [
-  { city: "Sachse, TX", href: "/dentist-sachse-tx", description: "Our home community — right here in Sachse." },
-  { city: "Garland, TX", href: "/dentist-garland-tx", description: "Serving Garland residents just minutes away." },
-  { city: "Rowlett, TX", href: "/dentist-rowlett-tx", description: "Convenient dental care for Rowlett families." },
-  { city: "Murphy, TX", href: "/dentist-murphy-tx", description: "Quality dentistry close to Murphy, TX." },
-  { city: "Wylie, TX", href: "/dentist-wylie-tx", description: "Trusted dental services for Wylie patients." },
-  { city: "Plano, TX", href: "/dentist-plano-tx", description: "Exceptional dental care for Plano families." },
-  { city: "Richardson, TX", href: "/dentist-richardson-tx", description: "Serving Richardson with compassionate dentistry." },
-  { city: "Allen, TX", href: "/dentist-allen-tx", description: "Quality dental care close to Allen, TX." },
-  { city: "Lucas, TX", href: "/dentist-lucas-tx", description: "Friendly dental services for Lucas residents." },
-  { city: "Parker, TX", href: "/dentist-parker-tx", description: "Trusted dentistry near Parker, TX." },
+  { city: "Sachse, TX", href: "/dentist-sachse-tx/", description: "Our home community — right here in Sachse." },
+  { city: "Garland, TX", href: "/dentist-garland-tx/", description: "Serving Garland residents just minutes away." },
+  { city: "Rowlett, TX", href: "/dentist-rowlett-tx/", description: "Convenient dental care for Rowlett families." },
+  { city: "Murphy, TX", href: "/dentist-murphy-tx/", description: "Quality dentistry close to Murphy, TX." },
+  { city: "Wylie, TX", href: "/dentist-wylie-tx/", description: "Trusted dental services for Wylie patients." },
+  { city: "Plano, TX", href: "/dentist-plano-tx/", description: "Exceptional dental care for Plano families." },
+  { city: "Richardson, TX", href: "/dentist-richardson-tx/", description: "Serving Richardson with compassionate dentistry." },
+  { city: "Allen, TX", href: "/dentist-allen-tx/", description: "Quality dental care close to Allen, TX." },
+  { city: "Lucas, TX", href: "/dentist-lucas-tx/", description: "Friendly dental services for Lucas residents." },
+  { city: "Parker, TX", href: "/dentist-parker-tx/", description: "Trusted dentistry near Parker, TX." },
 ];
 
 const ServiceLocationsPage = React.forwardRef<HTMLDivElement>((props, ref) => {

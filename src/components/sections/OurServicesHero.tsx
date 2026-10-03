@@ -48,7 +48,7 @@ const OurServicesHero = () => {
               className="bg-white hover:bg-white/90 px-8 py-6 text-base font-semibold shadow-lg"
               style={{ color: "hsl(184 82% 40%)" }}
             >
-              <a href="/request-an-appointment">Book an Appointment</a>
+              <a href="/request-an-appointment/">Book an Appointment</a>
             </Button>
             <Button
               asChild

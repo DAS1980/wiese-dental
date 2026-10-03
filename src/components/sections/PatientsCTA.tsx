@@ -60,7 +60,7 @@ const PatientsCTA = () => {
               variant="outline"
               className="border-2 border-white text-white bg-transparent hover:bg-white/10 px-8 py-6 text-base font-semibold"
             >
-              <a href="/request-an-appointment">
+              <a href="/request-an-appointment/">
                 <CalendarDays className="mr-2 h-5 w-5" />
                 Request Appointment
               </a>
