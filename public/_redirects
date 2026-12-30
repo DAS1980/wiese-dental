@@ -1,0 +1,60 @@
+# Old-site addresses. 301 = a matching page exists. 302 = temporary, until the real page is built.
+
+# Permanent
+/about-us.html /about-us/ 301
+/our-services.html /our-services/ 301
+/for-patients.html /for-patients/ 301
+/smile-gallery.html /smile-gallery/ 301
+/request-an-appointment.html /request-an-appointment/ 301
+/contact.html /request-an-appointment/ 301
+/meet-the-dentist.html /about-us/ 301
+/meet-the-team.html /about-us/ 301
+/tour-our-office.html /about-us/ 301
+/faqs.html /for-patients/ 301
+/reviews.html /about-us/ 301
+/dentist-near-murphy.html /dentist-murphy-tx/ 301
+/welcome / 301
+/welcome/ / 301
+/appointment-request /request-an-appointment/ 301
+/appointment-request/ /request-an-appointment/ 301
+/patient-resources/contact /request-an-appointment/ 301
+/patient-resources/contact/ /request-an-appointment/ 301
+/patient-reviews /about-us/ 301
+/patient-reviews/ /about-us/ 301
+
+# Temporary: the page has not been rebuilt yet
+/emergency-dentistry.html /our-services/ 302
+/dental-implants.html /our-services/ 302
+/orthodontics.html /our-services/ 302
+/cosmetic-dentistry.html /our-services/ 302
+/veneers.html /our-services/ 302
+/dental-crowns.html /our-services/ 302
+/restorative-dentistry.html /our-services/ 302
+/tooth-extractions.html /our-services/ 302
+/missing-teeth.html /our-services/ 302
+/dentures.html /our-services/ 302
+/gum-disease-treatment.html /our-services/ 302
+/preventive-dentistry.html /our-services/ 302
+/sedation-dentistry.html /our-services/ 302
+/tmj-therapy.html /our-services/ 302
+/dental-checkups-and-cleanings.html /our-services/ 302
+/advanced-dental-technology.html /about-us/ 302
+/cosmetic-dentistry /our-services/ 302
+/cosmetic-dentistry/ /our-services/ 302
+/implant-restoration /our-services/ 302
+/implant-restoration/ /our-services/ 302
+/laser-assisted-periodontal-treatment /our-services/ 302
+/laser-assisted-periodontal-treatment/ /our-services/ 302
+/services/restorations/dental-implants /our-services/ 302
+/services/restorations/dental-implants/ /our-services/ 302
+/services/endodontics/root-canal-therapy /our-services/ 302
+/services/endodontics/root-canal-therapy/ /our-services/ 302
+
+# 2019 site folders (wildcards must stay last)
+/services /our-services/ 301
+/our-practice /about-us/ 301
+/services/* /our-services/ 302
+/cosmetic-dentistry/* /our-services/ 302
+/implant-restoration/* /our-services/ 302
+/patient-resources/* /for-patients/ 301
+/our-practice/* /about-us/ 301
