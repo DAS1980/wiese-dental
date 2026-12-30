@@ -1,3 +1,4 @@
+import { BOOKING_URL } from "@/config/contact";
 import { Button } from "@/components/ui/button";
 
 const Hero = () => {
@@ -48,7 +49,7 @@ const Hero = () => {
                 className="bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white px-8 py-6 text-base md:text-lg rounded-md shadow-md transition-colors"
                 asChild
               >
-                <a href="#contact">Request an Appointment</a>
+                <a href={BOOKING_URL}>Request an Appointment</a>
               </Button>
             </div>
 
