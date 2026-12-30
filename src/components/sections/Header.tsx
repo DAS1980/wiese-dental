@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, MapPin, Phone } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_TEL } from "@/config/contact";
+import { BOOKING_URL, PHONE_DISPLAY, PHONE_TEL } from "@/config/contact";
 
 const Header = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -94,7 +94,7 @@ const Header = () => {
                 asChild
                 className="bg-[hsl(184_82%_40%)] hover:bg-[hsl(184_82%_35%)] text-white px-6"
               >
-                <a href="https://book.modento.io/wiese-dental">Appointment Request</a>
+                <a href={BOOKING_URL}>Appointment Request</a>
               </Button>
             </div>
 
