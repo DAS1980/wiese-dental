@@ -32,7 +32,7 @@ const AppointmentHero = () => {
           </h1>
 
           <p className="text-base md:text-lg leading-relaxed" style={{ color: "rgba(255,255,255,0.88)" }}>
-            We'd love to welcome you to our practice. Fill out the form below and our team will reach out to confirm your appointment time. Prefer to call? Reach us at{" "}
+            We'd love to welcome you to our practice. Request your visit online below. Prefer to call? Reach us at{" "}
             <a
               href={PHONE_TEL}
               className="underline font-semibold hover:opacity-80 transition-opacity"
